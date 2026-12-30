@@ -15,12 +15,6 @@ In my free time I work on Battlefield 1942: a new engine for the game, server to
 - [PurrfectMatch](https://github.com/kast7n/PurrfectMatchPublic): pet adoption platform built with .NET, React and SQL Server
 - [FinancesTracker](https://github.com/kast7n/FinancesTracker): personal finance tracker built with ASP.NET Core and SQLite
 
-### Tech
-
-- **Languages:** C#, TypeScript, Python, Rust
-- **Web:** .NET, React
-- **Databases:** SQL Server, PostgreSQL, SQLite
-
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/ali-rida-darsa/) · [alialridaaldarsa@gmail.com](mailto:alialridaaldarsa@gmail.com)
